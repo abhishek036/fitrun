@@ -1,0 +1,6 @@
+{
+  "name": "RunFit",
+  "description": "Premium running fitness tracker with AI coaching, GPS analysis, analytics, and social activity sharing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
